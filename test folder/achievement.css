@@ -1,0 +1,60 @@
+.achievement{
+        background-color: gray;
+      max-width: 1000px;
+      margin: 5px ;
+      padding: 60px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+      border-radius: 25px;
+      align-items: center;
+     
+    }
+    .project:hover{
+      transform: translateY(-8px) scale(1.02);
+      box-shadow: 0 8px 20px gray;
+    }
+    
+    
+    .project1{
+      color: rgb(153, 223, 244);
+      font-family:Georgia, 'Times New Roman', Times, serif;
+      text-align: center;
+      font-size: 1.5em;
+    }
+    .project-text{
+      color: rgb(241, 235, 240);
+      font-size: 1.5em;
+    }
+
+    .project-container{
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content:space-between;
+    }
+    .project-box{
+      background-color: rgb(61, 57, 57);
+      border-radius: 15px;
+      width: 250px;
+      height: 250px;
+      padding: 35px 30px;
+      text-align: center;
+      transition: transform 0.3s,box-shadow 0.3s;
+      box-shadow: 0 6px 10px gray;
+    }
+    .project-box:hover {
+      transform: translateY(-8px) scale(1.02);
+      box-shadow: 0 8px 20px gray;
+    }
+    .project-box>h3{
+      margin-bottom: 10px;
+      color:rgb(205, 130, 76)
+    }
+    .project-box>p{
+      font-size: 14px;
+      color: beige;
+    }
+    @media(max-width: 600px){
+      .project-box{
+        width: 90%;
+      }
+    }
